@@ -16,7 +16,21 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from basic.views import home,about,sample,simple,sample1,productInfo,filteringData,student_data,pagination
+from newapp.views import orderPlacing
+from registration.views import studentData
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('home/',home,name='home'),
+    path('about/',about,name='about'),
+    path('sample/',sample),
+    path('simple/',simple),
+    path('sample1/',sample1),
+    path('product/',productInfo),
+    path('filter/',filteringData),
+    path('student/',student_data),
+    path('pagination/',pagination),
+    path('order/',orderPlacing),
+    path('course/',studentData)
 ]
